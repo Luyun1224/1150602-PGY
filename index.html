@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>奇美醫院 115 年度 PGY 臨床技能訓練課程規劃</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   全域響應式設計 — 桌機 / 平板 / 手機 通用
+   策略：clamp() 流體字級、% 寬度、min-width:0 防溢出
+   斷點：≤640px 手機 / 641–1024px 平板 / ≥1025px 桌機
+   ============================================================ */
+
+:root{
+  --ink:#0e1b2c;
+  --ink-soft:#34465d;
+  --paper:#f5f1e8;
+  --paper-warm:#ede5d3;
+  --line:#cabea2;
+  --accent:#a8331d;
+  --accent-deep:#7a2113;
+  --gold:#b88a2a;
+  --teal:#1e5b5e;
+  --navy:#1f3a5f;
+  --warn:#c97316;
+  --green:#3d7a3d;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+/* 防止任何元素橫向溢出造成跑版 */
+html{
+  -webkit-text-size-adjust:100%;
+  overflow-x:hidden;
+}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+  line-height:1.6;
+  overflow-x:hidden;
+  min-width:320px;          /* 最窄支援到 320px */
+  word-wrap:break-word;
+  overflow-wrap:break-word; /* 長字串自動換行 */
+}
+body{
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(168,51,29,.04) 0%, transparent 35%),
+    radial-gradient(circle at 92% 88%, rgba(30,91,94,.04) 0%, transparent 35%),
+    repeating-linear-gradient(0deg, transparent 0 39px, rgba(14,27,44,.025) 39px 40px);
+}
+
+img,svg{max-width:100%;height:auto;display:block}
+
+/* 主容器 — padding 用 clamp 隨螢幕流動 */
+.wrap{
+  max-width:1320px;
+  margin:0 auto;
+  padding:clamp(20px, 4vw, 48px) clamp(16px, 4vw, 56px) clamp(40px, 6vw, 80px);
+}
+
+/* ========== HEADER 報頭 ========== */
+.masthead{
+  border-top:6px double var(--ink);
+  border-bottom:6px double var(--ink);
+  padding:clamp(18px, 3vw, 28px) 0 clamp(16px, 2.5vw, 24px);
+  margin-bottom:clamp(24px, 4vw, 36px);
+}
+.masthead-row{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:clamp(16px, 3vw, 32px);
+  flex-wrap:wrap;
+}
+.masthead-left{flex:1 1 280px;min-width:0}
+.masthead-eyebrow{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(12px, 1.3vw, 15px);
+  letter-spacing:.4em;color:var(--accent);
+  font-weight:700;margin-bottom:clamp(8px, 1.5vw, 14px);
+}
+.masthead-title{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(28px, 5.5vw, 54px);
+  line-height:1.15;font-weight:900;
+  color:var(--ink);letter-spacing:-.01em;
+  word-break:break-word;
+}
+.masthead-sub{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(15px, 2vw, 22px);
+  color:var(--ink-soft);
+  margin-top:clamp(8px, 1.5vw, 14px);
+  font-weight:500;
+}
+.masthead-right{
+  text-align:right;
+  font-size:clamp(13px, 1.4vw, 15px);
+  color:var(--ink-soft);
+  flex:0 1 auto;min-width:0;
+}
+.masthead-right div{margin-bottom:6px}
+.masthead-right strong{color:var(--ink);font-weight:700}
+.stamp{
+  display:inline-block;
+  border:3px solid var(--accent);color:var(--accent);
+  padding:clamp(6px, 1vw, 8px) clamp(10px, 1.5vw, 14px);
+  font-family:"Noto Serif TC",serif;font-weight:900;
+  font-size:clamp(14px, 1.6vw, 18px);
+  transform:rotate(-3deg);
+  margin-top:clamp(10px, 1.5vw, 14px);
+  background:rgba(255,255,255,.4);
+  letter-spacing:.15em;
+}
+
+/* ========== SECTION ========== */
+.sec{margin-top:clamp(36px, 5vw, 56px)}
+.sec-head{
+  display:flex;
+  align-items:baseline;
+  gap:clamp(10px, 1.5vw, 18px);
+  margin-bottom:clamp(16px, 2.5vw, 24px);
+  padding-bottom:clamp(10px, 1.5vw, 14px);
+  border-bottom:2px solid var(--ink);
+  flex-wrap:wrap;
+}
+.sec-num{
+  font-family:"JetBrains Mono",monospace;
+  font-size:clamp(14px, 1.6vw, 18px);
+  font-weight:700;color:var(--accent);
+  padding:4px 10px;border:2px solid var(--accent);
+  flex-shrink:0;
+}
+.sec-title{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(22px, 3.2vw, 32px);
+  font-weight:900;color:var(--ink);
+  min-width:0;
+}
+.sec-desc{
+  margin-left:auto;
+  font-size:clamp(13px, 1.4vw, 16px);
+  color:var(--ink-soft);font-style:italic;
+  max-width:520px;text-align:right;
+  flex:1 1 auto;min-width:0;
+}
+
+/* ========== 訓練架構 ========== */
+.framework{
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap:0;
+  border:2px solid var(--ink);background:#fff;
+  box-shadow:6px 6px 0 var(--ink);
+}
+.fw-col{padding:clamp(20px, 3vw, 32px);position:relative;min-width:0}
+.fw-col + .fw-col{border-left:2px solid var(--ink)}
+.fw-tag{
+  display:inline-block;
+  font-family:"JetBrains Mono",monospace;
+  font-size:clamp(11px, 1.2vw, 13px);
+  font-weight:700;letter-spacing:.15em;
+  padding:5px 12px;color:#fff;margin-bottom:14px;
+}
+.fw-col.y1 .fw-tag{background:var(--navy)}
+.fw-col.y2 .fw-tag{background:var(--teal)}
+.fw-title{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(20px, 2.8vw, 28px);
+  font-weight:900;margin-bottom:6px;
+  word-break:break-word;
+}
+.fw-people{
+  font-size:clamp(14px, 1.6vw, 16px);
+  color:var(--ink-soft);margin-bottom:18px;
+}
+.fw-people strong{
+  font-size:clamp(18px, 2.2vw, 22px);
+  color:var(--accent);font-weight:900;
+  font-family:"JetBrains Mono",monospace;
+}
+
+.fw-count{
+  background:var(--paper-warm);
+  border:2px dashed var(--ink);
+  padding:clamp(14px, 2vw, 18px) clamp(14px, 2vw, 20px);
+  margin:18px 0;text-align:center;
+}
+.fw-count-lbl{
+  font-family:"JetBrains Mono",monospace;
+  font-size:clamp(10px, 1.1vw, 12px);
+  font-weight:700;letter-spacing:.2em;
+  color:var(--ink-soft);margin-bottom:6px;
+}
+.fw-count-num{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(56px, 8vw, 78px);
+  font-weight:900;line-height:1;color:var(--accent);
+  display:inline-block;
+}
+.fw-count-unit{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(18px, 2.4vw, 24px);
+  font-weight:700;color:var(--ink);
+  margin-left:8px;
+  vertical-align:clamp(12px, 1.8vw, 18px);
+}
+.fw-count-sub{
+  font-size:clamp(12px, 1.3vw, 14px);
+  color:var(--ink-soft);margin-top:6px;
+  font-family:"Noto Serif TC",serif;
+}
+.fw-focus{
+  font-size:clamp(14px, 1.5vw, 16px);
+  line-height:1.7;color:var(--ink);
+  padding-top:14px;border-top:1px dashed var(--line);
+}
+.fw-focus b{color:var(--accent-deep);font-weight:700}
+
+.fw-list{margin-top:14px;display:flex;flex-direction:column;gap:6px}
+.fw-list-item{
+  display:flex;gap:10px;align-items:baseline;
+  font-size:clamp(13px, 1.4vw, 15px);
+  color:var(--ink);
+  padding:6px 10px;
+  background:#fff;border-left:3px solid var(--accent);
+  min-width:0;
+}
+.fw-list-no{
+  font-family:"JetBrains Mono",monospace;
+  font-size:clamp(10px, 1.1vw, 12px);
+  font-weight:700;color:var(--accent);
+  flex:0 0 22px;
+}
+.fw-list-name{flex:1 1 auto;min-width:0;word-break:break-word}
+.fw-list-hrs{
+  font-family:"JetBrains Mono",monospace;
+  font-size:clamp(10px, 1.1vw, 12px);
+  color:var(--ink-soft);font-weight:700;
+  flex-shrink:0;
+}
+
+/* ========== 數據條 ========== */
+.metrics{
+  display:grid;
+  grid-template-columns:repeat(4, minmax(0, 1fr));
+  gap:0;
+  margin-top:clamp(20px, 3vw, 32px);
+  border:2px solid var(--ink);background:#fff;
+}
+.metric{padding:clamp(14px, 2vw, 22px) clamp(10px, 1.5vw, 20px);text-align:center;min-width:0}
+.metric + .metric{border-left:2px solid var(--ink)}
+.metric-num{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(28px, 4.5vw, 48px);
+  font-weight:900;color:var(--accent);
+  line-height:1;margin-bottom:8px;
+  word-break:break-word;
+}
+.metric-lbl{
+  font-size:clamp(12px, 1.4vw, 15px);
+  color:var(--ink-soft);letter-spacing:.05em;
+}
+
+/* ========== 課程卡片 — 完整 11 欄位版 ========== */
+.courses{
+  display:flex;flex-direction:column;
+  gap:clamp(20px, 3vw, 32px);
+}
+.card{
+  background:#fff;
+  border:2px solid var(--ink);
+  box-shadow:5px 5px 0 var(--ink);
+  position:relative;
+  overflow:hidden;
+}
+
+/* 卡片頂部 — 標題列 */
+.card-head{
+  padding:clamp(16px, 2.5vw, 22px) clamp(18px, 2.5vw, 28px);
+  border-bottom:2px solid var(--ink);
+  background:var(--paper-warm);
+  display:flex;
+  align-items:flex-start;
+  gap:clamp(14px, 2vw, 24px);
+  flex-wrap:wrap;
+}
+.card-head-main{flex:1 1 260px;min-width:0}
+.card-no{
+  font-family:"JetBrains Mono",monospace;
+  font-size:clamp(11px, 1.2vw, 13px);
+  font-weight:700;color:var(--accent);
+  letter-spacing:.2em;margin-bottom:6px;
+}
+.card-title{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(20px, 2.8vw, 28px);
+  font-weight:900;color:var(--ink);
+  line-height:1.25;
+  word-break:break-word;
+}
+.card-tags{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.tag{
+  font-size:clamp(11px, 1.2vw, 13px);
+  font-weight:700;
+  padding:4px 11px;letter-spacing:.05em;
+  font-family:"JetBrains Mono",monospace;
+}
+.tag.y1{background:var(--navy);color:#fff}
+.tag.y2{background:var(--teal);color:#fff}
+.tag.both{background:var(--ink);color:#fff}
+
+/* 卡片右上 — 基本資訊摘要 */
+.card-head-meta{
+  display:flex;gap:0;
+  border:2px solid var(--ink);
+  background:#fff;
+  flex:0 1 auto;
+  flex-wrap:wrap;
+}
+.meta-cell{
+  padding:clamp(6px, 1vw, 8px) clamp(10px, 1.5vw, 14px);
+  text-align:center;
+  min-width:clamp(70px, 9vw, 90px);
+  flex:1 1 auto;
+}
+.meta-cell + .meta-cell{border-left:1.5px solid var(--ink)}
+.meta-lbl{
+  font-family:"JetBrains Mono",monospace;
+  font-size:clamp(9px, 1vw, 10px);
+  font-weight:700;color:var(--ink-soft);
+  letter-spacing:.1em;margin-bottom:2px;
+}
+.meta-val{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(15px, 1.8vw, 18px);
+  font-weight:900;color:var(--ink);
+}
+
+/* 卡片主體 — 兩欄 grid */
+.card-body{
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap:0;
+}
+.card-col{
+  padding:clamp(18px, 2.5vw, 24px) clamp(18px, 2.5vw, 28px);
+  min-width:0;
+}
+.card-col + .card-col{border-left:2px solid var(--ink)}
+
+.field{margin-bottom:clamp(14px, 2vw, 20px)}
+.field:last-child{margin-bottom:0}
+.field-lbl{
+  font-family:"JetBrains Mono",monospace;
+  font-size:clamp(10px, 1.1vw, 11px);
+  font-weight:700;color:var(--accent);
+  letter-spacing:.15em;margin-bottom:8px;
+  display:flex;align-items:center;gap:8px;
+  word-break:break-word;
+}
+.field-lbl::before{
+  content:"";display:inline-block;
+  width:18px;height:2px;background:var(--accent);
+  flex-shrink:0;
+}
+.field-title{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(14px, 1.6vw, 16px);
+  font-weight:700;color:var(--ink);
+  margin-bottom:6px;letter-spacing:.02em;
+}
+.field-content{
+  font-size:clamp(14px, 1.5vw, 15.5px);
+  line-height:1.7;color:var(--ink);
+  word-break:break-word;
+}
+.field-content.muted{color:var(--ink-soft);font-size:clamp(13px, 1.4vw, 15px)}
+.field-content ol{padding-left:22px;margin:0}
+.field-content ol li{margin-bottom:4px}
+.field-content.tbd{color:var(--warn);font-weight:700}
+.field-content b{color:var(--accent-deep);font-weight:700}
+
+/* 學習目標列表特殊樣式 */
+.obj-list{padding-left:0;list-style:none;margin:0;counter-reset:obj}
+.obj-list li{
+  position:relative;
+  padding-left:28px;margin-bottom:7px;
+  font-size:clamp(14px, 1.5vw, 15.5px);
+  line-height:1.65;
+  word-break:break-word;
+}
+.obj-list li::before{
+  content:counter(obj);counter-increment:obj;
+  position:absolute;left:0;top:1px;
+  width:20px;height:20px;border-radius:50%;
+  background:var(--accent);color:#fff;
+  font-family:"JetBrains Mono",monospace;
+  font-size:11px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+
+/* KSA 分類 */
+.ksa-tag{
+  display:inline-block;
+  background:var(--ink);color:#fff;
+  font-family:"JetBrains Mono",monospace;
+  font-size:clamp(10px, 1.1vw, 11px);
+  font-weight:700;padding:2px 8px;
+  margin-right:6px;letter-spacing:.05em;
+}
+
+/* 設備教具標籤 */
+.equip-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.equip-item{
+  background:#fdf6e8;border:1.5px solid var(--ink);
+  padding:6px 12px;
+  font-size:clamp(13px, 1.4vw, 14.5px);
+  font-weight:500;color:var(--ink);
+  line-height:1.4;
+  max-width:100%;
+  word-break:break-word;
+}
+
+/* 評核資訊兩聯式 */
+.assess-grid{
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap:0;
+  border:2px solid var(--ink);margin-top:4px;
+}
+.assess-cell{
+  padding:clamp(10px, 1.5vw, 12px) clamp(10px, 1.5vw, 14px);
+  background:#fff;min-width:0;
+}
+.assess-cell + .assess-cell{border-left:1.5px solid var(--ink)}
+.assess-key{
+  font-family:"JetBrains Mono",monospace;
+  font-size:clamp(9px, 1vw, 10px);
+  font-weight:700;color:var(--accent);
+  letter-spacing:.15em;margin-bottom:4px;
+}
+.assess-val{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(14px, 1.6vw, 16px);
+  font-weight:700;color:var(--ink);
+  word-break:break-word;
+}
+.assess-val.tbd{color:var(--warn)}
+.assess-val.ok{color:var(--green)}
+
+/* 對應核心能力 */
+.epa-block{
+  background:#f6f3eb;
+  border-left:4px solid var(--gold);
+  padding:clamp(8px, 1.2vw, 10px) clamp(10px, 1.5vw, 14px);
+  font-size:clamp(13px, 1.4vw, 14.5px);
+  line-height:1.65;
+  word-break:break-word;
+}
+.epa-block b{color:var(--ink);font-weight:700}
+
+/* 補救機制框 */
+.remedy{
+  background:#fff7e6;
+  border:1.5px dashed var(--warn);
+  padding:clamp(8px, 1.2vw, 10px) clamp(10px, 1.5vw, 14px);
+  font-size:clamp(13px, 1.4vw, 14.5px);
+  line-height:1.65;color:var(--ink);
+  word-break:break-word;
+}
+.remedy b{color:var(--warn);font-weight:700}
+
+/* ========== 共識重點 ========== */
+.principles{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0, 1fr));
+  gap:clamp(14px, 2vw, 20px);
+}
+.principle{
+  background:#fff;border:2px solid var(--ink);
+  padding:clamp(18px, 2.5vw, 22px) clamp(18px, 2.5vw, 22px) clamp(20px, 2.8vw, 24px);
+  position:relative;
+  min-width:0;
+}
+.principle-num{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(48px, 6.5vw, 64px);
+  font-weight:900;line-height:1;
+  color:var(--paper-warm);
+  position:absolute;top:8px;right:14px;
+  -webkit-text-stroke:1.5px var(--accent);
+}
+.principle-title{
+  font-family:"Noto Serif TC",serif;
+  font-size:clamp(17px, 2vw, 20px);
+  font-weight:900;color:var(--ink);
+  margin-bottom:10px;position:relative;z-index:2;
+}
+.principle-body{
+  font-size:clamp(14px, 1.5vw, 15.5px);
+  line-height:1.65;color:var(--ink-soft);
+  position:relative;z-index:2;
+  word-break:break-word;
+}
+.principle-body b{color:var(--accent-deep);font-weight:700}
+
+/* ========== Footer ========== */
+.footer{
+  margin-top:clamp(40px, 6vw, 64px);
+  padding-top:clamp(16px, 2.5vw, 24px);
+  border-top:3px double var(--ink);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  font-size:clamp(12px, 1.3vw, 14px);
+  color:var(--ink-soft);
+  font-family:"Noto Serif TC",serif;
+  flex-wrap:wrap;
+}
+
+/* ============================================================
+   響應式斷點
+   ============================================================ */
+
+/* ★ 平板（1024px 以下）：卡片內部雙欄變單欄、設備條從 4 變 2 */
+@media (max-width: 1024px){
+  .card-body{grid-template-columns:1fr}
+  .card-col + .card-col{border-left:none;border-top:2px solid var(--ink)}
+  .sec-desc{flex-basis:100%;text-align:left;margin-left:0;margin-top:4px}
+}
+
+/* ★ 中型平板（768px 以下）：架構區、共識重點變單欄；metrics 變 2x2 */
+@media (max-width: 768px){
+  .framework{grid-template-columns:1fr}
+  .fw-col + .fw-col{border-left:none;border-top:2px solid var(--ink)}
+  .principles{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(2, minmax(0, 1fr))}
+  .metric:nth-child(2){border-left:2px solid var(--ink)}
+  .metric:nth-child(3),
+  .metric:nth-child(4){border-top:2px solid var(--ink)}
+  .metric:nth-child(3){border-left:none}
+  .masthead-row{flex-direction:column}
+  .masthead-right{text-align:left;margin-top:8px}
+}
+
+/* ★ 手機（640px 以下）：再精簡，標題列改直排，meta 全寬橫向 */
+@media (max-width: 640px){
+  .card-head{flex-direction:column;align-items:stretch}
+  .card-head-meta{width:100%}
+  .meta-cell{flex:1 1 33%}
+  .assess-grid{grid-template-columns:1fr}
+  .assess-cell + .assess-cell{border-left:none;border-top:1.5px solid var(--ink)}
+  .footer{flex-direction:column;align-items:flex-start}
+  .card{box-shadow:3px 3px 0 var(--ink)}
+  .framework{box-shadow:4px 4px 0 var(--ink)}
+}
+
+/* ★ 小型手機（400px 以下）：陰影縮減、間距更緊 */
+@media (max-width: 400px){
+  .metrics{grid-template-columns:1fr}
+  .metric + .metric{border-left:none;border-top:2px solid var(--ink)}
+  .card{box-shadow:2px 2px 0 var(--ink)}
+  .stamp{transform:rotate(-2deg)}
+}
+
+/* ★ 高解析螢幕（≥1600px）：放大上限，避免內容稀疏 */
+@media (min-width: 1600px){
+  .wrap{max-width:1440px}
+}
+
+/* 列印支援（會議列印用） */
+@media print{
+  body{background:#fff}
+  .card,.framework,.metrics,.principle{box-shadow:none;page-break-inside:avoid}
+  .wrap{padding:20px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ============ 報頭 ============ -->
+  <header class="masthead">
+    <div class="masthead-row">
+      <div class="masthead-left">
+        <div class="masthead-eyebrow">奇美醫院 教學部 · 臨床技能中心</div>
+        <h1 class="masthead-title">115 年度 PGY<br>臨床技能訓練課程規劃</h1>
+        <div class="masthead-sub">課程協作成果完整彙整 · 第二次籌備會議報告</div>
+      </div>
+      <div class="masthead-right">
+        <div><strong>第二次籌備會議</strong></div>
+        <div>114 / 06 / 02（二）12:00</div>
+        <div>教學大樓 3F 教學部討論室</div>
+        <div class="stamp">會議簡報</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ 1. 學員年度修課架構 ============ -->
+  <section class="sec">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2 class="sec-title">學員年度修課架構</h2>
+      <span class="sec-desc">原則上每位學員均須完成每一模組訓練</span>
+    </div>
+
+    <div class="framework">
+      <div class="fw-col y1">
+        <span class="fw-tag">YEAR · 01</span>
+        <div class="fw-title">PGY1　共同基礎必修</div>
+        <div class="fw-people">學員數　<strong>46</strong>　位</div>
+
+        <div class="fw-count">
+          <div class="fw-count-lbl">每位學員　PGY1 須完成</div>
+          <div>
+            <span class="fw-count-num">8</span>
+            <span class="fw-count-unit">個課程模組</span>
+          </div>
+          <div class="fw-count-sub">總時數約 14 hr（含講課 + 實作 + Workshop）</div>
+        </div>
+
+        <div class="fw-list">
+          <div class="fw-list-item"><span class="fw-list-no">01</span><span class="fw-list-name">急救概念</span><span class="fw-list-hrs">2 hr</span></div>
+          <div class="fw-list-item"><span class="fw-list-no">02</span><span class="fw-list-name">重溫 ACLS + TRM</span><span class="fw-list-hrs">2 hr</span></div>
+          <div class="fw-list-item"><span class="fw-list-no">03</span><span class="fw-list-name">氣管內管：技術操作與臨床應用</span><span class="fw-list-hrs">2 hr</span></div>
+          <div class="fw-list-item"><span class="fw-list-no">04</span><span class="fw-list-name">急性呼吸困難擬真演練</span><span class="fw-list-hrs">3 hr</span></div>
+          <div class="fw-list-item"><span class="fw-list-no">05</span><span class="fw-list-name">休克處置</span><span class="fw-list-hrs">2 hr</span></div>
+          <div class="fw-list-item"><span class="fw-list-no">06</span><span class="fw-list-name">CVC（Echo + 無菌技術）</span><span class="fw-list-hrs">2 hr</span></div>
+          <div class="fw-list-item"><span class="fw-list-no">07</span><span class="fw-list-name">生命末期醫療決策（Lecture）</span><span class="fw-list-hrs">1 hr</span></div>
+          <div class="fw-list-item"><span class="fw-list-no">08</span><span class="fw-list-name">基礎超音波 Workshop</span><span class="fw-list-hrs">4 hr</span></div>
+        </div>
+
+        <div class="fw-focus">
+          聚焦 <b>值班所需之核心技能</b> 與基本臨床處置；以小班實作（hands-on）為主，
+          建議師生比 <b>1:5～1:6</b>。
+        </div>
+      </div>
+
+      <div class="fw-col y2">
+        <span class="fw-tag">YEAR · 02</span>
+        <div class="fw-title">PGY2　進階與分組必選修</div>
+        <div class="fw-people">學員數　<strong>48</strong>　位</div>
+
+        <div class="fw-count">
+          <div class="fw-count-lbl">每位學員　PGY2 須完成</div>
+          <div>
+            <span class="fw-count-num">2</span>
+            <span class="fw-count-unit">個課程模組</span>
+          </div>
+          <div class="fw-count-sub">總時數約 4 hr（依協作規劃表現有設計）</div>
+        </div>
+
+        <div class="fw-list">
+          <div class="fw-list-item"><span class="fw-list-no">01</span><span class="fw-list-name">急性呼吸困難擬真演練（進階）</span><span class="fw-list-hrs">3 hr</span></div>
+          <div class="fw-list-item"><span class="fw-list-no">02</span><span class="fw-list-name">生命末期醫療決策（SP 演練）</span><span class="fw-list-hrs">1 hr</span></div>
+        </div>
+
+        <div class="fw-focus">
+          依學員主修科部（內、外、婦、兒組等）提供 <b>不同深度進修</b>，
+          給予臨床困境解答；不分組學員亦可 <b>自由選修</b>。
+          PGY1 未達 Level 3 之模組，於 PGY2 重新修習。
+        </div>
+      </div>
+    </div>
+
+    <div class="metrics">
+      <div class="metric"><div class="metric-num">8</div><div class="metric-lbl">課程模組總數</div></div>
+      <div class="metric"><div class="metric-num">94</div><div class="metric-lbl">兩年總學員數</div></div>
+      <div class="metric"><div class="metric-num">1:5–6</div><div class="metric-lbl">建議師生比</div></div>
+      <div class="metric"><div class="metric-num">1–1.5h</div><div class="metric-lbl">單次授課原則</div></div>
+    </div>
+  </section>
+
+  <!-- ============ 2. 課程模組總覽 — 完整 11 欄位 ============ -->
+  <section class="sec">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2 class="sec-title">課程模組總覽（完整欄位）</h2>
+      <span class="sec-desc">8 大課程模組　·　完整呈現協作表所有資訊</span>
+    </div>
+
+    <div class="courses">
+
+      <!-- ========================================= -->
+      <!-- 1. 急救概念 -->
+      <!-- ========================================= -->
+      <article class="card">
+        <div class="card-head">
+          <div class="card-head-main">
+            <div class="card-no">MODULE · 01</div>
+            <div class="card-title">急救概念</div>
+            <div class="card-tags"><span class="tag y1">PGY1</span></div>
+          </div>
+          <div class="card-head-meta">
+            <div class="meta-cell"><div class="meta-lbl">每梯人數</div><div class="meta-val">10–15</div></div>
+            <div class="meta-cell"><div class="meta-lbl">時數</div><div class="meta-val">2 hr</div></div>
+            <div class="meta-cell"><div class="meta-lbl">地點</div><div class="meta-val">教學大樓 4F</div></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <!-- 左欄 -->
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">負責教師</div>
+              <div class="field-content"><b>急診醫學科　李季恆 醫師</b></div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">訓練對象與人數</div>
+              <div class="field-content">PGY1，每梯次約 10–15 人</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">學習目標 Learning Objectives</div>
+              <ol class="obj-list">
+                <li>能正確說明急救的定義與適用範疇</li>
+                <li>能辨識需要立即急救介入的臨床情境</li>
+                <li>了解院內急救系統的啟動流程與個人責任</li>
+                <li>建立正確的急救態度：沉著、系統化、團隊導向</li>
+              </ol>
+            </div>
+            <div class="field">
+              <div class="field-lbl">對應核心能力 / EPA</div>
+              <div class="epa-block">
+                <b>核心能力</b>：醫療照護（PC）、醫學知識（MK）<br>
+                <b>EPA</b>：認識急重症病人並啟動適當處置流程
+              </div>
+            </div>
+          </div>
+
+          <!-- 右欄 -->
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">教學方法</div>
+              <div class="field-content">課堂講授 + 小組討論</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">評核機制</div>
+              <div class="assess-grid">
+                <div class="assess-cell">
+                  <div class="assess-key">評核方式</div>
+                  <div class="assess-val">筆試</div>
+                </div>
+                <div class="assess-cell">
+                  <div class="assess-key">通過門檻</div>
+                  <div class="assess-val ok">80 分</div>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">未通過之輔導與補救機制</div>
+              <div class="remedy">安排下次課程並重新考核</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">所需設備與教具</div>
+              <div class="equip-list">
+                <span class="equip-item">投影設備</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ========================================= -->
+      <!-- 2. 重溫 ACLS + TRM -->
+      <!-- ========================================= -->
+      <article class="card">
+        <div class="card-head">
+          <div class="card-head-main">
+            <div class="card-no">MODULE · 02</div>
+            <div class="card-title">重溫 ACLS + TRM</div>
+            <div class="card-tags"><span class="tag y1">PGY1</span></div>
+          </div>
+          <div class="card-head-meta">
+            <div class="meta-cell"><div class="meta-lbl">每梯人數</div><div class="meta-val">8</div></div>
+            <div class="meta-cell"><div class="meta-lbl">時數</div><div class="meta-val">2 hr</div></div>
+            <div class="meta-cell"><div class="meta-lbl">地點</div><div class="meta-val">教學大樓 4F</div></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">負責教師</div>
+              <div class="field-content tbd">⚑ 未定（待會議確認）</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">訓練對象與人數</div>
+              <div class="field-content">PGY1，每班 8 人</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">需要時間與地點</div>
+              <div class="field-content">講課 1 hr + 實作 1 hr　·　教學大樓 4F</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">學習目標 Learning Objectives</div>
+              <ol class="obj-list">
+                <li>能說明 ACLS 急救團隊的各角色職責</li>
+                <li>能運用 closed-loop communication 進行正確指令傳遞與確認</li>
+                <li>能在模擬情境中擔任指定角色並有效執行任務</li>
+                <li>了解急救過程中交接班與情境意識的重要性</li>
+              </ol>
+            </div>
+            <div class="field">
+              <div class="field-lbl">對應核心能力 / EPA</div>
+              <div class="epa-block">
+                <b>核心能力</b>：人際溝通（ICS）、系統化思考（SBP）、醫療照護（PC）<br>
+                <b>EPA</b>：參與急救團隊並執行指定角色任務
+              </div>
+            </div>
+          </div>
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">教學方法</div>
+              <div class="field-content">概念講授 + 臨床情境模擬演練</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">評核機制</div>
+              <div class="assess-grid">
+                <div class="assess-cell">
+                  <div class="assess-key">評核方式</div>
+                  <div class="assess-val">筆試</div>
+                </div>
+                <div class="assess-cell">
+                  <div class="assess-key">通過門檻</div>
+                  <div class="assess-val ok">80 分</div>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">未通過之輔導與補救機制</div>
+              <div class="remedy">安排下次課程並重新考核</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">所需設備與教具</div>
+              <div class="equip-list">
+                <span class="equip-item">高擬真模擬人</span>
+                <span class="equip-item">除顫器訓練機</span>
+                <span class="equip-item">急救推車道具組</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ========================================= -->
+      <!-- 3. 氣管內管：技術操作與臨床情境應用 -->
+      <!-- ========================================= -->
+      <article class="card">
+        <div class="card-head">
+          <div class="card-head-main">
+            <div class="card-no">MODULE · 03</div>
+            <div class="card-title">氣管內管：技術操作與臨床情境應用</div>
+            <div class="card-tags"><span class="tag y1">PGY1</span></div>
+          </div>
+          <div class="card-head-meta">
+            <div class="meta-cell"><div class="meta-lbl">每梯人數</div><div class="meta-val">6–8</div></div>
+            <div class="meta-cell"><div class="meta-lbl">時數</div><div class="meta-val">2 hr</div></div>
+            <div class="meta-cell"><div class="meta-lbl">地點</div><div class="meta-val">教學大樓 4F</div></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">負責教師</div>
+              <div class="field-content"><b>急診醫學科　李季恆 醫師</b></div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">訓練對象與人數</div>
+              <div class="field-content">PGY1，每班 6–8 人</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">需要時間與地點</div>
+              <div class="field-content">講課 1 hr + 實作 1 hr　·　教學大樓 4F</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">學習目標 Learning Objectives</div>
+              <ol class="obj-list">
+                <li>能說明氣管內管的適應症、禁忌症及潛在併發症</li>
+                <li>能正確使用喉鏡及氣管內管，在模擬人上完成插管操作</li>
+                <li>能執行插管後確認</li>
+                <li>能在 RSI 情境中說明藥物選擇</li>
+              </ol>
+            </div>
+            <div class="field">
+              <div class="field-lbl">對應核心能力 / EPA</div>
+              <div class="epa-block">
+                <b>核心能力</b>：醫療照護（PC）、操作技術（PBL）、醫學知識（MK）<br>
+                <b>EPA</b>：執行緊急氣道管理（含氣管插管）
+              </div>
+            </div>
+          </div>
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">教學方法</div>
+              <div class="field-content">概念講授 + 模擬模型操作練習</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">評核機制</div>
+              <div class="assess-grid">
+                <div class="assess-cell">
+                  <div class="assess-key">評核方式</div>
+                  <div class="assess-val tbd">待補</div>
+                </div>
+                <div class="assess-cell">
+                  <div class="assess-key">通過門檻</div>
+                  <div class="assess-val tbd">待補</div>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">未通過之輔導與補救機制</div>
+              <div class="remedy"><b>⚑ 尚未填寫</b>（待會議補齊）</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">所需設備與教具</div>
+              <div class="equip-list">
+                <span class="equip-item">氣道訓練模型</span>
+                <span class="equip-item">插管用具</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ========================================= -->
+      <!-- 4. 急性呼吸困難擬真演練 -->
+      <!-- ========================================= -->
+      <article class="card">
+        <div class="card-head">
+          <div class="card-head-main">
+            <div class="card-no">MODULE · 04</div>
+            <div class="card-title">急性呼吸困難擬真演練</div>
+            <div class="card-tags"><span class="tag both">PGY1 / PGY2</span></div>
+          </div>
+          <div class="card-head-meta">
+            <div class="meta-cell"><div class="meta-lbl">每梯人數</div><div class="meta-val">4</div></div>
+            <div class="meta-cell"><div class="meta-lbl">時數</div><div class="meta-val">3 hr</div></div>
+            <div class="meta-cell"><div class="meta-lbl">地點</div><div class="meta-val">教學大樓 4F</div></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">負責教師</div>
+              <div class="field-content"><b>急診醫學科　李季恆 醫師 + 急診醫學科 專科護理師</b></div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">訓練對象與人數</div>
+              <div class="field-content">PGY1 / PGY2，每梯次約 4 人</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">需要時間與地點</div>
+              <div class="field-content">實作 3 hr　·　教學大樓 4F</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">學習目標 Learning Objectives</div>
+              <ol class="obj-list">
+                <li>能說明氣管內管的適應症、禁忌症及潛在併發症</li>
+                <li>能正確使用喉鏡及氣管內管，在模擬人上完成插管操作</li>
+                <li>能執行插管後確認（EtCO₂、胸部聽診、CXR 判讀）</li>
+                <li>能在 RSI（Rapid Sequence Intubation）情境中說明藥物選擇與給藥順序</li>
+              </ol>
+            </div>
+            <div class="field">
+              <div class="field-lbl">對應核心能力 / EPA</div>
+              <div class="epa-block">
+                <b>核心能力</b>：醫療照護（PC）、操作技術（PBL）、醫學知識（MK）<br>
+                <b>EPA</b>：執行緊急氣道管理（含氣管插管）
+              </div>
+            </div>
+          </div>
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">教學方法</div>
+              <div class="field-content">模擬演練</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">評核機制</div>
+              <div class="assess-grid">
+                <div class="assess-cell">
+                  <div class="assess-key">評核方式</div>
+                  <div class="assess-val">EPA</div>
+                </div>
+                <div class="assess-cell">
+                  <div class="assess-key">通過門檻</div>
+                  <div class="assess-val ok">EPA Level 2</div>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">未通過之輔導與補救機制</div>
+              <div class="remedy">安排下次課程並重新考核</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">所需設備與教具</div>
+              <div class="equip-list">
+                <span class="equip-item">假人模型</span>
+                <span class="equip-item">插管器具</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ========================================= -->
+      <!-- 5. 休克 -->
+      <!-- ========================================= -->
+      <article class="card">
+        <div class="card-head">
+          <div class="card-head-main">
+            <div class="card-no">MODULE · 05</div>
+            <div class="card-title">休克</div>
+            <div class="card-tags"><span class="tag y1">PGY1</span></div>
+          </div>
+          <div class="card-head-meta">
+            <div class="meta-cell"><div class="meta-lbl">每梯人數</div><div class="meta-val">10–15</div></div>
+            <div class="meta-cell"><div class="meta-lbl">時數</div><div class="meta-val">2 hr</div></div>
+            <div class="meta-cell"><div class="meta-lbl">地點</div><div class="meta-val">教學大樓 4F</div></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">負責教師</div>
+              <div class="field-content tbd">⚑ 未定（待會議確認）</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">訓練對象與人數</div>
+              <div class="field-content">PGY1，每梯次約 10–15 人</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">需要時間與地點</div>
+              <div class="field-content">講課 2 hr　·　教學大樓 4F</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">學習目標 Learning Objectives</div>
+              <ol class="obj-list">
+                <li>能分類四大 shock 類型（低血容、心因性、分布性、阻塞性）並說明病理機轉</li>
+                <li>能執行初步 Shock 評估：ABCDE 及血流動力學參數判讀</li>
+                <li>能說明各類升壓藥物（Norepinephrine、Dopamine、Vasopressin 等）之適應症與劑量原則</li>
+              </ol>
+            </div>
+            <div class="field">
+              <div class="field-lbl">對應核心能力 / EPA</div>
+              <div class="epa-block">
+                <b>核心能力</b>：醫療照護（PC）、醫學知識（MK）<br>
+                <b>EPA</b>：評估血流動力學不穩定之病人並啟動適當處置
+              </div>
+            </div>
+          </div>
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">教學方法</div>
+              <div class="field-content">課堂講授、PBL</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">評核機制</div>
+              <div class="assess-grid">
+                <div class="assess-cell">
+                  <div class="assess-key">評核方式</div>
+                  <div class="assess-val">筆試</div>
+                </div>
+                <div class="assess-cell">
+                  <div class="assess-key">通過門檻</div>
+                  <div class="assess-val ok">80 分</div>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">未通過之輔導與補救機制</div>
+              <div class="remedy">安排下次課程並重新考核</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">所需設備與教具</div>
+              <div class="equip-list">
+                <span class="equip-item">投影設備</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ========================================= -->
+      <!-- 6. CVC -->
+      <!-- ========================================= -->
+      <article class="card">
+        <div class="card-head">
+          <div class="card-head-main">
+            <div class="card-no">MODULE · 06</div>
+            <div class="card-title">中心靜脈導管放置（超音波導引）<br>＋無菌技術</div>
+            <div class="card-tags"><span class="tag y1">PGY1</span></div>
+          </div>
+          <div class="card-head-meta">
+            <div class="meta-cell"><div class="meta-lbl">每梯人數</div><div class="meta-val">4–6</div></div>
+            <div class="meta-cell"><div class="meta-lbl">時數</div><div class="meta-val">2 hr</div></div>
+            <div class="meta-cell"><div class="meta-lbl">地點</div><div class="meta-val">技能中心</div></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">負責教師</div>
+              <div class="field-content tbd">⚑ 未定（待會議確認）</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">訓練對象與人數</div>
+              <div class="field-content">PGY1，每班 4–6 人</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">需要時間與地點</div>
+              <div class="field-content">講課 1 hr + 實作 1 hr</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">學習目標 Learning Objectives</div>
+              <ol class="obj-list">
+                <li>能說明 CVC 的適應症（藥物輸注、血液動力監測、血液透析）與禁忌症</li>
+                <li>能在模擬模具上完整演示操作步驟</li>
+                <li>能執行置管前超音波定位</li>
+                <li>能說明無菌操作原則</li>
+                <li>能辨識並說明常見併發症（氣胸、血胸、動脈誤穿）之預防與處理</li>
+              </ol>
+            </div>
+            <div class="field">
+              <div class="field-lbl">對應核心能力 / EPA</div>
+              <div class="epa-block">
+                <b>核心能力</b>：醫療照護（PC）、操作技術（PBL）、病人照護（SBP）<br>
+                <b>EPA</b>：在監督下執行中心靜脈導管置放
+              </div>
+            </div>
+          </div>
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">教學方法</div>
+              <div class="field-content">課堂講授 + 模具操作</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">評核機制</div>
+              <div class="assess-grid">
+                <div class="assess-cell">
+                  <div class="assess-key">評核方式</div>
+                  <div class="assess-val">DOPS</div>
+                </div>
+                <div class="assess-cell">
+                  <div class="assess-key">通過門檻</div>
+                  <div class="assess-val tbd">待補</div>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">未通過之輔導與補救機制</div>
+              <div class="remedy">
+                <b>1.</b> 課後立即給予雙向回饋，針對失分步驟示範正確做法<br>
+                <b>2.</b> 安排練習並個別輔導計畫，並暫緩於臨床獨立執行
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">所需設備與教具</div>
+              <div class="equip-list">
+                <span class="equip-item">CVC 置放模擬模具</span>
+                <span class="equip-item">CVC 套組</span>
+                <span class="equip-item">超音波機</span>
+                <span class="equip-item">無菌手套</span>
+                <span class="equip-item">消毒棉棒</span>
+                <span class="equip-item">無菌洞巾</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ========================================= -->
+      <!-- 7. 醫學倫理_安寧 -->
+      <!-- ========================================= -->
+      <article class="card">
+        <div class="card-head">
+          <div class="card-head-main">
+            <div class="card-no">MODULE · 07</div>
+            <div class="card-title">生命末期醫療決策與溝通</div>
+            <div class="card-tags"><span class="tag both">PGY1 / PGY2 分級設計</span></div>
+          </div>
+          <div class="card-head-meta">
+            <div class="meta-cell"><div class="meta-lbl">每組人數</div><div class="meta-val">4–5</div></div>
+            <div class="meta-cell"><div class="meta-lbl">梯次</div><div class="meta-val">約 10 梯</div></div>
+            <div class="meta-cell"><div class="meta-lbl">時數</div><div class="meta-val">各 1 hr</div></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">負責教師</div>
+              <div class="field-content"><b>家醫部主治醫師 3 名（預計：張彤、林宏民、李茂庭 醫師）</b></div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">訓練對象與人數</div>
+              <div class="field-content">PGY1: 46 人　·　PGY2: 48 人　·　一組 4～5 人，約 10 梯</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">需要時間與地點</div>
+              <div class="field-content">
+                <b>PGY1</b>：Lecture 1 hr<br>
+                <b>PGY2</b>：情境說明 + SP 演練　共 1 hr
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">學習目標 Learning Objectives</div>
+              <div class="field-content">
+                <div style="margin-bottom:10px">
+                  <span class="ksa-tag">Knowledge</span>
+                  <ol class="obj-list" style="margin-top:6px">
+                    <li>區辨 DNR 意願書與同意書之法律效力、簽署資格與撤回程序</li>
+                    <li>說明「不施行心肺復甦術」與「不進行維生醫療」之定義與範疇差異</li>
+                    <li>醫療文件之法律效力</li>
+                  </ol>
+                </div>
+                <div style="margin-bottom:10px">
+                  <span class="ksa-tag">Attitude</span>
+                  <div style="margin-top:6px;padding-left:6px">
+                    尊重病人自主原則與家屬參與決策之倫理意涵，正確理解安寧照護並非「放棄治療」。（放在 PGY2）
+                  </div>
+                </div>
+                <div>
+                  <span class="ksa-tag">Skills</span>
+                  <ol class="obj-list" style="margin-top:6px;counter-reset:obj">
+                    <li>以結構化溝通框架（SPIKES）向病人或家屬說明 DNR</li>
+                    <li>正確完成 DNR 意願書或同意書簽署</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">對應核心能力 / EPA</div>
+              <div class="epa-block">
+                <b>核心能力</b>：病患照顧（PC）、人際關係及溝通技巧（ICS）、專業素養（Professionalism）
+              </div>
+            </div>
+          </div>
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">教學方法</div>
+              <div class="field-content">
+                <b style="color:var(--navy)">PGY1</b>：Lecture（含授課 + 討論）<br><br>
+                <b style="color:var(--teal)">PGY2</b>：情境演練
+                <div style="margin-top:6px;padding:10px 12px;background:#f6f3eb;border-left:3px solid var(--gold);font-size:14.5px;line-height:1.6">
+                  <b>情境範例</b>：
+                  <ul style="margin:4px 0 0 18px;padding:0">
+                    <li>值班時病人很喘、意識清楚，需要插管但病人拒絕</li>
+                    <li>癌末病患已簽署 DNR 意願書但家屬拒絕執行</li>
+                  </ul>
+                </div>
+                <div style="margin-top:8px;font-size:14.5px;color:var(--ink-soft);line-height:1.65">
+                  若一組 4 人，則分為兩兩一組，輪流當 SP，互相評 mini-CEX，預估一人 8–10 分鐘。
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">評核機制</div>
+              <div class="assess-grid">
+                <div class="assess-cell">
+                  <div class="assess-key">評核方式</div>
+                  <div class="assess-val" style="font-size:14px;line-height:1.5">
+                    PGY1：不用評估<br>
+                    PGY2：mini-CEX<br>
+                    PGY 結束前：OSCE
+                  </div>
+                </div>
+                <div class="assess-cell">
+                  <div class="assess-key">通過門檻</div>
+                  <div class="assess-val ok">Level 3<br><span style="font-size:12px;font-weight:500;color:var(--ink-soft)">（PGY2 結束後）</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">未通過之輔導與補救機制</div>
+              <div class="remedy">
+                不判定通過與否，但可回饋於臨床教師及最後 OSCE 評分作為後續住院醫師評量
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">所需設備與教具</div>
+              <div class="equip-list">
+                <span class="equip-item">DNR 意願書</span>
+                <span class="equip-item">DNR 同意書</span>
+                <span class="equip-item">mini-CEX 表單</span>
+                <span class="equip-item">SP 劇本</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ========================================= -->
+      <!-- 8. PGY1 基礎超音波教學 -->
+      <!-- ========================================= -->
+      <article class="card">
+        <div class="card-head">
+          <div class="card-head-main">
+            <div class="card-no">MODULE · 08</div>
+            <div class="card-title">PGY1 基礎超音波教學</div>
+            <div class="card-tags"><span class="tag y1">PGY1</span></div>
+          </div>
+          <div class="card-head-meta">
+            <div class="meta-cell"><div class="meta-lbl">每梯人數</div><div class="meta-val">≤ 24</div></div>
+            <div class="meta-cell"><div class="meta-lbl">時數</div><div class="meta-val">4 hr</div></div>
+            <div class="meta-cell"><div class="meta-lbl">型式</div><div class="meta-val">Workshop</div></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">負責教師</div>
+              <div class="field-content"><b>急診醫學科　林昱惠 醫師 + 急診資深住院醫師</b></div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">訓練對象與人數</div>
+              <div class="field-content">PGY1，每梯次 24 人以內</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">需要時間與地點</div>
+              <div class="field-content">Workshop 預估 4 小時（半小時大堂課 + 小組分站練習）</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">學習目標 Learning Objectives</div>
+              <div class="field-content">
+                <div style="margin-bottom:10px">
+                  <span class="ksa-tag">K</span>
+                  <span style="margin-left:4px">超音波物理與各系統影像判讀基礎</span>
+                </div>
+                <div style="margin-bottom:10px">
+                  <span class="ksa-tag">S</span>
+                  <span style="margin-left:4px">能取得 FAST / AAA / IVC、肺 / DVT、肝膽腎膀胱標準切面，能在 phantom 完成超音波導引血管穿刺</span>
+                </div>
+                <div>
+                  <span class="ksa-tag">A</span>
+                  <span style="margin-left:4px">建立 growth mindset、值班主動掃描留影像之習慣</span>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">對應核心能力 / EPA</div>
+              <div class="epa-block">
+                <b>ACGME</b>：病人照護（Patient Care）、醫學知識（Medical Knowledge）為主
+              </div>
+            </div>
+          </div>
+          <div class="card-col">
+            <div class="field">
+              <div class="field-lbl">教學方法</div>
+              <div class="field-content">
+                大堂課講授（總論 + 物理） + 小組分站「先授課後 hands-on」 + 標準病人實掃 + phantom 模擬演練
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">評核機制</div>
+              <div class="assess-grid">
+                <div class="assess-cell">
+                  <div class="assess-key">評核方式</div>
+                  <div class="assess-val" style="font-size:14px;line-height:1.5">
+                    形成性為主：站內即時回饋；超音波能力於 PGY1 年末統一評量驗收
+                  </div>
+                </div>
+                <div class="assess-cell">
+                  <div class="assess-key">通過門檻</div>
+                  <div class="assess-val" style="font-size:13.5px;line-height:1.5;font-weight:500">
+                    Workshop 無及格門檻（屬入門訓練）；正式達標標準依 PGY1 年末統一評量規定
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">未通過之輔導與補救機制</div>
+              <div class="remedy">Workshop 階段不判定通過與否</div>
+            </div>
+            <div class="field">
+              <div class="field-lbl">所需設備與教具</div>
+              <div class="equip-list">
+                <span class="equip-item">超音波機器 × 4 台</span>
+                <span class="equip-item">可攜式超音波 × 2 台</span>
+                <span class="equip-item">標準病人 × 3 位</span>
+                <span class="equip-item">血管穿刺 phantom × 4 個</span>
+                <span class="equip-item">針具</span>
+                <span class="equip-item">床 × 3 張</span>
+                <span class="equip-item">耗材：jelly、衛生紙</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ 3. 行政與資源共識 ============ -->
+  <section class="sec">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2 class="sec-title">行政配套與資源共識</h2>
+      <span class="sec-desc">院級資源整合　·　由臨床技能中心統一支援</span>
+    </div>
+
+    <div class="principles">
+      <div class="principle">
+        <div class="principle-num">A</div>
+        <div class="principle-title">院級資源整合</div>
+        <div class="principle-body">
+          由教學部臨床技能中心統一支援 <b>行政、場地、教具、講師費與 SP</b>，
+          避免單一講師獨自承擔大量學員。
+        </div>
+      </div>
+      <div class="principle">
+        <div class="principle-num">B</div>
+        <div class="principle-title">小班實作為主</div>
+        <div class="principle-body">
+          避免大堂講課，以 <b>hands-on 小班實作</b> 為主，
+          建議師生比 <b>1:5～1:6</b>，單次授課 <b>1–1.5 hr</b>。
+        </div>
+      </div>
+      <div class="principle">
+        <div class="principle-num">C</div>
+        <div class="principle-title">經費標準</div>
+        <div class="principle-body">
+          院級統一發放：醫師講師費 <b>$1,000 / hr</b>、
+          SP 費用 <b>$500 / hr</b>，後續研議 OSCE 教案設計費補助。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div>奇美醫院 教學部 · 臨床技能中心</div>
+    <div>第二次籌備會議　114 / 06 / 02</div>
+  </footer>
+
+</div>
+</body>
+</html>
